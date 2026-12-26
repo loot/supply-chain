@@ -95,6 +95,18 @@ criteria = "safe-to-deploy"
 delta = "0.12.0 -> 0.13.1"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.const-random]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.1.18 -> 0.1.20"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.const-random-macro]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.1.16 -> 0.1.18"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.convert_case]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
@@ -106,6 +118,12 @@ who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "0.10.0 -> 0.12.0"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.crc32fast]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.5.6"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.crc32fast]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -142,6 +160,12 @@ who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "0.2.3 -> 0.2.4"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.crypto-common]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.1.6 -> 0.2.2"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.ctor]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -233,6 +257,12 @@ criteria = "safe-to-deploy"
 delta = "0.13.4 -> 0.13.5"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.digest]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "0.11.3"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.dtor]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
@@ -265,9 +295,27 @@ aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/ref
 
 [[audits.fastrand]]
 who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "2.3.0 -> 2.5.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.fastrand]]
+who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-run"
 delta = "2.3.0 -> 2.5.0"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.flate2]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.1.5 -> 1.1.11"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.formatx]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "0.4.2"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.getrandom]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -281,11 +329,47 @@ criteria = "safe-to-deploy"
 delta = "0.11.0 -> 0.12.2"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.hashlink]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.12.2 -> 0.12.3"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.indexmap]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "2.14.0 -> 2.14.2"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.jiff]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.jiff-core]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.jiff-static]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.jiff-tzdb]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.0.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.jiff-tzdb-platform]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.0.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.libloading]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -329,6 +413,12 @@ who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "2.7.4 -> 2.7.5"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.memchr]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "2.8.3 -> 2.8.4"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.napi]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -395,6 +485,12 @@ who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "5.0.0 -> 5.4.0"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.ordered-float]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "5.4.0 -> 5.5.1"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.pest]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -554,6 +650,12 @@ criteria = "safe-to-deploy"
 delta = "0.11.1 -> 0.12.0"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.rust-sugiyama]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "0.4.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.rustc-hash]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
@@ -565,6 +667,24 @@ who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "2.1.2 -> 2.1.3"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.rustc-hash]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "2.1.3 -> 2.1.4"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.rustversion]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.0.20 -> 1.0.23"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.same-file]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.0.6"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.saphyr]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -620,7 +740,25 @@ criteria = "safe-to-deploy"
 delta = "1.0.228 -> 1.0.229"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.serde]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.0.229 -> 1.0.230"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.serde_core]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.0.228 -> 1.0.229"
+aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.serde_core]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.0.229 -> 1.0.230"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.serde_derive]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
 delta = "1.0.228 -> 1.0.229"
@@ -629,8 +767,27 @@ aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/mas
 [[audits.serde_derive]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
-delta = "1.0.228 -> 1.0.229"
-aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+delta = "1.0.229 -> 1.0.230"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.serde_json]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.0.149"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.serde_spanned]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.1.1 -> 1.1.3"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.sha1]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.10.6 -> 0.11.0"
+notes = "I can't tell if the aarch64_sha2 implementation is correct, but it doesn't look unsound."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.slab]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -653,6 +810,12 @@ aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/ref
 [[audits.syn]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
+delta = "2.0.117 -> 2.0.119"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.syn]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
 delta = "2.0.117 -> 3.0.3"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
@@ -668,6 +831,18 @@ criteria = "safe-to-deploy"
 delta = "0.13.2 -> 0.13.5"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.tempfile]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "3.3.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.thiserror]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "2.0.21"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[audits.thiserror]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
@@ -677,8 +852,56 @@ aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/mas
 [[audits.thiserror-impl]]
 who = "Oliver Hamlet <git@ortham.net>"
 criteria = "safe-to-deploy"
+version = "2.0.21"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.thiserror-impl]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
 delta = "2.0.12 -> 2.0.21"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.toml]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.2.3+spec-1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.toml_datetime]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.1.1+spec-1.1.0 -> 1.1.3+spec-1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.toml_parser]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.1.7+spec-1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.toml_writer]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.1.1+spec-1.1.0 -> 1.2.0+spec-1.1.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.typed-path]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "0.13.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.typenum]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.20.1"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.ucd-trie]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "0.1.7 -> 0.1.8"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[audits.unicode-ident]]
 who = "Oliver Hamlet <git@ortham.net>"
@@ -686,12 +909,56 @@ criteria = "safe-to-deploy"
 delta = "1.0.18 -> 1.0.27"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[audits.walkdir]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "2.5.1"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.winnow]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "1.0.5"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.zeroize]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.9.1 -> 1.9.2"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.zeroize_derive]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+delta = "1.4.2 -> 1.5.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[audits.zip]]
+who = "Oliver Hamlet <git@ortham.net>"
+criteria = "safe-to-deploy"
+version = "9.9.0"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.array-parameterized-test]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:loot/libloot"
+start = "2026-11-27"
+end = "2027-12-12"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[trusted.cc]]
 criteria = "safe-to-deploy"
 trusted-publisher = "github:rust-lang/cc-rs"
 start = "2025-09-01"
 end = "2027-10-17"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.cc]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/cc-rs"
+start = "2025-09-01"
+end = "2027-12-07"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.esplugin]]
 criteria = "safe-to-deploy"
@@ -715,12 +982,26 @@ start = "2025-09-29"
 end = "2027-01-26"
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
 
+[[trusted.esplugin]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:Ortham/esplugin"
+start = "2025-09-29"
+end = "2027-12-13"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[trusted.find-msvc-tools]]
 criteria = "safe-to-deploy"
 trusted-publisher = "github:rust-lang/cc-rs"
 start = "2025-09-05"
 end = "2027-10-17"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.find-msvc-tools]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/cc-rs"
+start = "2025-09-05"
+end = "2027-12-07"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.futures-task]]
 criteria = "safe-to-deploy"
@@ -768,6 +1049,13 @@ start = "2026-10-02"
 end = "2027-10-17"
 aggregated-from = "https://raw.githubusercontent.com/loot/libloot/refs/heads/master/supply-chain/audits.toml"
 
+[[trusted.libc]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/libc"
+start = "2026-10-02"
+end = "2027-12-08"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[trusted.libloadorder]]
 criteria = "safe-to-deploy"
 trusted-publisher = "github:Ortham/libloadorder"
@@ -781,6 +1069,13 @@ trusted-publisher = "github:Ortham/libloadorder"
 start = "2025-08-01"
 end = "2027-01-26"
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.libloadorder]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:Ortham/libloadorder"
+start = "2025-08-01"
+end = "2027-12-13"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.libloot]]
 criteria = "safe-to-deploy"
@@ -789,6 +1084,13 @@ start = "2025-08-11"
 end = "2027-01-26"
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
 
+[[trusted.libloot]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:loot/libloot"
+start = "2025-08-11"
+end = "2027-12-13"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[trusted.loot-condition-interpreter]]
 criteria = "safe-to-deploy"
 trusted-publisher = "github:loot/loot-condition-interpreter"
@@ -802,6 +1104,13 @@ trusted-publisher = "github:loot/loot-condition-interpreter"
 start = "2025-09-29"
 end = "2027-01-26"
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.loot-condition-interpreter]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:loot/loot-condition-interpreter"
+start = "2025-09-29"
+end = "2027-12-13"
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.pyo3]]
 criteria = "safe-to-deploy"
@@ -855,6 +1164,22 @@ end = "2026-09-28"
 notes = "kennykerr is on the Windows team at Microsoft."
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
 
+[[trusted.windows-link]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2024-07-17"
+end = "2027-12-07"
+notes = "kennykerr is on the Windows team at Microsoft."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.windows-registry]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2024-02-15"
+end = "2027-12-12"
+notes = "kennykerr is on the Windows team at Microsoft."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
 [[trusted.windows-result]]
 criteria = "safe-to-deploy"
 user-id = 64539
@@ -870,6 +1195,22 @@ start = "2024-02-02"
 end = "2026-09-28"
 notes = "kennykerr is on the Windows team at Microsoft."
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.windows-result]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2024-02-02"
+end = "2027-12-12"
+notes = "kennykerr is on the Windows team at Microsoft."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.windows-strings]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2024-02-02"
+end = "2027-12-12"
+notes = "kennykerr is on the Windows team at Microsoft."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.windows-sys]]
 criteria = "safe-to-deploy"
@@ -894,6 +1235,14 @@ start = "2021-11-15"
 end = "2026-09-28"
 notes = "kennykerr is on the Windows team at Microsoft."
 aggregated-from = "https://raw.githubusercontent.com/loot/metadata-validator/refs/heads/master/supply-chain/audits.toml"
+
+[[trusted.windows-sys]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2021-11-15"
+end = "2027-12-07"
+notes = "kennykerr is on the Windows team at Microsoft."
+aggregated-from = "https://raw.githubusercontent.com/loot/loot/refs/heads/master/supply-chain/audits.toml"
 
 [[trusted.windows-targets]]
 criteria = "safe-to-deploy"
